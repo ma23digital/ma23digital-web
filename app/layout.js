@@ -1,5 +1,6 @@
 import './globals.css';
 import Navbar from './components/Navbar';
+import Footer from './components/Footer';
 
 const siteUrl = 'https://ma23digital.my.id';
 const defaultTitle =
@@ -148,7 +149,8 @@ export default function RootLayout({ children }) {
       </head>
       <body className="bg-slate-50 text-slate-800 antialiased">
         <Navbar />
-        {children}
+        <div className="flex-1">{children}</div>
+        <Footer />
       </body>
     </html>
   );
