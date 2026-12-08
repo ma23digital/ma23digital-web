@@ -18,13 +18,13 @@ export default function PrivacyPolicyPage() {
         </h1>
         
         <p className="text-slate-300 text-sm md:text-base leading-relaxed">
-          Terakhir diperbarui: September 2026. Selamat datang di **MA23DIGITAL**. Kami menghormati privasi Anda dan berkomitmen untuk melindungi data pribadi yang Anda bagikan kepada kami.
+          Terakhir diperbarui: September 2026. Selamat datang di <strong>MA23DIGITAL</strong>. Kami menghormati privasi Anda dan berkomitmen untuk melindungi data pribadi yang Anda bagikan kepada kami.
         </p>
 
         <section className="space-y-3">
           <h2 className="text-xl font-bold text-emerald-400">1. Pengolahan Data Invoice Online</h2>
           <p className="text-slate-300 text-sm leading-relaxed">
-            Layanan <i>Alat Pembuat Invoice Online Gratis</i> di situs MA23DIGITAL beroperasi penuh di sisi klien (client-side browser). Seluruh data transaksi, nama perusahaan, nilai tagihan, dan file logo yang Anda unggah **tidak disimpan** di server kami, melainkan diolah langsung di peramban Anda.
+            Layanan <i>Alat Pembuat Invoice Online Gratis</i> di situs MA23DIGITAL beroperasi penuh di sisi klien (client-side browser). Seluruh data transaksi, nama perusahaan, nilai tagihan, dan file logo yang Anda unggah <strong>tidak disimpan</strong> di server kami, melainkan diolah langsung di peramban Anda.
           </p>
         </section>
 

@@ -18,7 +18,7 @@ export default function TermsOfServicePage() {
         </h1>
         
         <p className="text-slate-300 text-sm md:text-base leading-relaxed">
-          Terakhir diperbarui: September 2026. Dengan mengakses dan menggunakan situs **MA23DIGITAL**, Anda menyetujui untuk terikat oleh Syarat dan Ketentuan berikut.
+          Terakhir diperbarui: September 2026. Dengan mengakses dan menggunakan situs <strong>MA23DIGITAL</strong>, Anda menyetujui untuk terikat oleh Syarat dan Ketentuan berikut.
         </p>
 
         <section className="space-y-3">
