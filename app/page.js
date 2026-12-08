@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import ContactSection from './components/ContactSection';
 
 export default function Home() {
   const [activeModal, setActiveModal] = useState(null);
@@ -510,28 +511,7 @@ export default function Home() {
       )}
 
       {/* 5. Kontak */}
-      <section id="kontak" className="max-w-5xl mx-auto p-6 scroll-mt-20 text-center">
-        <h2 className="text-3xl font-bold text-slate-900 mb-4">Hubungi Kami</h2>
-        <p className="text-slate-600 mb-6">Konsultasikan kebutuhan pembuatan website, dokumentasi sistem, dan pengolahan data Anda bersama MA23DIGITAL.</p>
-        
-        <div className="inline-block bg-slate-900 text-white p-8 rounded-2xl shadow-xl text-left border border-slate-800 min-w-[320px]">
-          <p className="font-bold text-xl text-lime-400 mb-1">MA23DIGITAL</p>
-          <p className="text-xs text-slate-400 font-semibold mb-4">Studio Pengembangan Custom System & Website</p>
-          
-          <div className="space-y-2 text-sm text-slate-300">
-            <p><strong>Owner:</strong> Maulana Septiyadi</p>
-            <p><strong>Email:</strong> ma23digital@gmail.com</p>
-          </div>
-
-          <div className="mt-4 pt-4 border-t border-slate-800">
-            <p className="text-xs text-slate-400 font-semibold uppercase tracking-wider mb-1">Alamat Studio:</p>
-            <p className="text-sm text-slate-200 leading-relaxed">
-              Cluster Magnolia Puri Harmoni Pasir Mukti Blok N1 No.19<br />
-              Kec. Citeureup, Kab. Bogor, Jawa Barat 16810
-            </p>
-          </div>
-        </div>
-      </section>
+      <ContactSection />
     </main>
   );
 }
