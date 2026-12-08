@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "panduan-membuat-invoice-profesional-freelancer-umkm",
+    "title": "Panduan Lengkap Membuat Invoice Profesional untuk Freelancer dan UMKM",
+    "excerpt": "Pelajari komponen wajib dalam faktur penagihan, cara mengatur termin pembayaran, perhitungan PPN/PPh 23, hingga ekspor PDF siap kirim tanpa software rumit.",
+    "category": "Bisnis & Keuangan",
+    "publishedAt": "2026-12-08",
+    "readTime": "4 menit baca",
+    "author": "Maulana Septiyadi",
+    "ctaType": "invoice",
+    "sections": [
+      {
+        "heading": "Mengapa Format Invoice yang Rapi Mempercepat Pembayaran?",
+        "paragraphs": [
+          "Bagi freelancer, konsultan IT, maupun pelaku UMKM, invoice bukan sekadar catatan tagihan, melainkan dokumen resmi yang menjadi dasar pencairan dana di bagian keuangan klien. Faktur yang tidak memiliki nomor urut, rincian pekerjaan, atau informasi rekening yang jelas sering tertunda proses verifikasinya.",
+          "Dengan standar penomoran dan struktur informasi yang konsisten sejak awal kerja sama, proses administrasi penagihan menjadi lebih transparan dan mudah diaudit baik oleh pengirim maupun penerima."
+        ]
+      },
+      {
+        "heading": "Komponen Wajib yang Harus Ada di Dalam Invoice",
+        "paragraphs": [
+          "Pastikan setiap dokumen invoice mencantumkan identitas pengirim (nama usaha atau personal, logo, dan kontak), identitas klien, nomor invoice unik, tanggal terbit, serta tanggal jatuh tempo (due date).",
+          "Pada bagian rincian item, tuliskan deskripsi jasa atau barang secara spesifik beserta kuantitas, harga satuan, diskon bila ada, serta komponen pajak seperti PPN 11% atau potongan PPh 23. Cantumkan juga instruksi pembayaran seperti nama bank, nomor rekening, dan nama pemilik rekening pada bagian catatan."
+        ]
+      },
+      {
+        "heading": "Cara Praktis Membuat Invoice Siap Kirim Tanpa Instal Aplikasi",
+        "paragraphs": [
+          "Anda tidak perlu langsung membeli software akuntansi berbayar jika kebutuhan penagihan masih berfokus pada pembuatan faktur proyek atau transaksi harian. Gunakan alat pembuat invoice berbasis web yang dapat menyimpan profil pengirim langsung di browser.",
+          "Melalui alat pembuat invoice gratis dari MA23DIGITAL, Anda dapat mengatur mata uang (IDR, USD, SGD), menerapkan preset pajak otomatis, menyalin ringkasan tagihan untuk dikirim via WhatsApp, serta mencetak dokumen ke format PDF ukuran A4 dalam hitungan detik."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "custom-system-vs-aplikasi-siap-pakai-untuk-bisnis",
+    "title": "Custom System vs Aplikasi Siap Pakai: Kapan Bisnis Perlu Pengembangan Khusus?",
+    "excerpt": "Bandingkan kelebihan aplikasi SaaS siap pakai dan pengembangan custom system agar investasi teknologi sesuai dengan alur operasional perusahaan.",
+    "category": "Pengembangan Sistem",
+    "publishedAt": "2026-12-08",
+    "readTime": "5 menit baca",
+    "author": "Maulana Septiyadi",
+    "ctaType": "contact",
+    "sections": [
+      {
+        "heading": "Keterbatasan Aplikasi Siap Pakai Saat Operasional Berkembang",
+        "paragraphs": [
+          "Aplikasi siap pakai (off-the-shelf atau SaaS) sangat efektif pada tahap awal karena dapat langsung digunakan tanpa waktu pengembangan. Namun, seiring bertambahnya cabang, divisi, atau aturan bisnis yang spesifik, alur kerja standar sering kali tidak lagi mencukupi.",
+          "Banyak tim akhirnya harus melakukan pekerjaan manual berulang di luar sistem—seperti memindahkan data ke spreadsheet terpisah—karena fitur pelaporan, hak akses multi-role, atau integrasi API internal tidak tersedia pada paket standar."
+        ]
+      },
+      {
+        "heading": "Keunggulan Pengembangan Website dan Sistem Custom",
+        "paragraphs": [
+          "Sistem custom dirancang mengikuti alur kerja nyata perusahaan, mulai dari struktur persetujuan (approval), kontrol hak akses per divisi, hingga integrasi ke database atau layanan pihak ketiga seperti Payment Gateway dan WhatsApp.",
+          "Selain fleksibilitas fitur, perusahaan juga memiliki kendali penuh atas struktur data, keamanan, performa server, serta pengembangan modul lanjutan tanpa terikat biaya langganan per pengguna yang terus membengkak."
+        ]
+      },
+      {
+        "heading": "Opsi Modifikasi dan Enhancement Sistem yang Sudah Berjalan",
+        "paragraphs": [
+          "Membangun sistem sesuai kebutuhan tidak selalu harus dimulai dari nol. Jika perusahaan sudah menggunakan platform open-source seperti Perfex CRM, Laravel, atau aplikasi internal lama, pendekatan kustomisasi modul dan perbaikan performa (enhancement) sering menjadi solusi paling efisien.",
+          "Tim MA23DIGITAL membantu menganalisis alur bisnis Anda terlebih dahulu untuk menentukan apakah lebih tepat membangun sistem baru atau memodifikasi sistem yang sudah ada."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pentingnya-dokumentasi-teknis-dan-skema-database",
+    "title": "Pentingnya Dokumentasi Teknis, Manual Book, dan Skema Database pada Aplikasi Produksi",
+    "excerpt": "Aplikasi yang berjalan di production membutuhkan dokumentasi teknis dan panduan pengguna yang rapi agar mudah dipelihara dan dikembangkan dalam jangka panjang.",
+    "category": "Dokumentasi & Data",
+    "publishedAt": "2026-12-08",
+    "readTime": "4 menit baca",
+    "author": "Maulana Septiyadi",
+    "ctaType": "contact",
+    "sections": [
+      {
+        "heading": "Risiko Sistem Tanpa Dokumentasi yang Terstruktur",
+        "paragraphs": [
+          "Banyak aplikasi bisnis berhasil dirilis ke lingkungan production, tetapi mengalami hambatan besar ketika perlu penambahan fitur baru, migrasi server, atau serah terima tim teknis. Tanpa dokumentasi arsitektur dan skema database, proses pelacakan bug memakan waktu jauh lebih lama.",
+          "Begitu pula dari sisi pengguna operasional: fitur yang lengkap sering tidak dimanfaatkan secara optimal karena tidak tersedia panduan penggunaan (User Manual) yang mudah dipahami."
+        ]
+      },
+      {
+        "heading": "Tiga Jenis Dokumentasi Utama yang Perlu Dimiliki Sistem",
+        "paragraphs": [
+          "Pertama adalah User Manual / Manual Book yang menjelaskan alur penggunaan aplikasi per peran pengguna lengkap dengan tangkapan layar langkah demi langkah.",
+          "Kedua adalah Dokumentasi Teknis & Arsitektur yang merangkum struktur modul, integrasi API, konfigurasi environment, dan alur deployment. Ketiga adalah Skema Database (ERD & kamus data) untuk menjaga integritas relasi tabel pada MySQL, PostgreSQL, maupun Oracle."
+        ]
+      },
+      {
+        "heading": "Menyiapkan Dokumentasi untuk Audit dan Pengembangan Berkelanjutan",
+        "paragraphs": [
+          "Dokumentasi yang rapi sangat membantu proses audit internal, kepatuhan standar operasional, maupun evaluasi manajemen risiko proyek. Selain itu, pengolahan dan pembersihan data terstruktur memastikan laporan manajemen selalu akurat.",
+          "Apabila sistem Anda membutuhkan penyusunan Manual Book, pemetaan skema database, atau pengolahan data terstruktur, MA23DIGITAL siap mendampingi penyusunannya sesuai standar kebutuhan organisasi Anda."
+        ]
+      }
+    ]
+  }
+]

@@ -28,6 +28,7 @@ export default function Navbar() {
         <Link href="/#tentang" className="hover:text-lime-400 transition">Tentang Kami</Link>
         <Link href="/#layanan" className="hover:text-lime-400 transition">Layanan</Link>
         <Link href="/#portofolio" className="hover:text-lime-400 transition">Portofolio</Link>
+        <Link href="/blog" className="hover:text-lime-400 transition">Blog</Link>
         <Link href="/#kontak" className="hover:text-lime-400 transition">Kontak</Link>
         <Link href="/invoice" className="bg-gradient-to-r from-lime-500 to-cyan-500 text-slate-950 px-4 py-2 rounded-lg font-bold hover:opacity-90 transition">
           Coba Invoice Gratis
@@ -56,6 +57,7 @@ export default function Navbar() {
           <Link href="/#tentang" onClick={() => setIsOpen(false)} className="hover:text-lime-400 transition">Tentang Kami</Link>
           <Link href="/#layanan" onClick={() => setIsOpen(false)} className="hover:text-lime-400 transition">Layanan</Link>
           <Link href="/#portofolio" onClick={() => setIsOpen(false)} className="hover:text-lime-400 transition">Portofolio</Link>
+          <Link href="/blog" onClick={() => setIsOpen(false)} className="hover:text-lime-400 transition">Blog</Link>
           <Link href="/#kontak" onClick={() => setIsOpen(false)} className="hover:text-lime-400 transition">Kontak</Link>
           <Link href="/invoice" onClick={() => setIsOpen(false)} className="bg-gradient-to-r from-lime-500 to-cyan-500 text-slate-950 px-4 py-2.5 rounded-lg font-bold text-center hover:opacity-90 transition">
             Coba Invoice Gratis
