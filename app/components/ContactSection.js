@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-const WHATSAPP_NUMBER = '6281234567890'; // Ganti dengan nomor WhatsApp aktif MA23DIGITAL
+const WHATSAPP_NUMBER = '6285722686622'; // Ganti dengan nomor WhatsApp aktif MA23DIGITAL
 
 const SERVICE_OPTIONS = [
   'Pengembangan Website & Sistem Custom',
