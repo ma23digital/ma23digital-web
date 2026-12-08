@@ -130,6 +130,10 @@ export default function RootLayout({ children }) {
           name="google-site-verification"
           content="RqOyLMyw8iVVVgjchf3ZnN9Wi6-nFppl7jLzUMGQhnk"
         />
+        <meta
+          name="google-site-verification"
+          content="33G6XKk43mOGWbLsSD7Ff58Kl5FGee-UhlF1Mt9JPpM"
+        />
         {/* Google AdSense Script */}
         <script
           async
