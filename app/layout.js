@@ -106,6 +106,10 @@ const jsonLd = {
   logo: `${siteUrl}/logo.png`,
   image: `${siteUrl}/og-image.png`,
   description: defaultDescription,
+  sameAs: [
+    'https://www.instagram.com/ma23digital/',
+    'https://www.tiktok.com/@ma23digital',
+  ],
   founder: {
     '@type': 'Person',
     name: 'Maulana Septiyadi',
@@ -147,7 +151,7 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="bg-slate-50 text-slate-800 antialiased">
+      <body className="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
         <Navbar />
         <div className="flex-1">{children}</div>
         <Footer />

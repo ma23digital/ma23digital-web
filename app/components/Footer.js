@@ -10,7 +10,23 @@ export default function Footer() {
           © {currentYear} <span className="text-white font-semibold">MA23DIGITAL</span>. All rights reserved.
         </p>
 
-        <nav aria-label="Legal" className="flex items-center gap-6">
+        <div className="flex flex-wrap items-center justify-center gap-6">
+          <a
+            href="https://www.instagram.com/ma23digital/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-white transition-colors"
+          >
+            Instagram
+          </a>
+          <a
+            href="https://www.tiktok.com/@ma23digital"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-white transition-colors"
+          >
+            TikTok
+          </a>
           <Link
             href="/privacy-policy"
             className="hover:text-white transition-colors"
@@ -23,7 +39,7 @@ export default function Footer() {
           >
             Terms of Service
           </Link>
-        </nav>
+        </div>
       </div>
     </footer>
   );
