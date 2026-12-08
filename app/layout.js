@@ -1,40 +1,49 @@
 import './globals.css';
 import Navbar from './components/Navbar';
-import Script from 'next/script';
+
+const siteUrl = 'https://ma23digital.my.id';
+const defaultTitle =
+  'MA23DIGITAL | Jasa Pengembangan Website, Dokumentasi Aplikasi & Pengolahan Data';
+const defaultDescription =
+  'Mitra teknologi di Bandung untuk jasa pembuatan website, custom system, dokumentasi aplikasi, pengolahan data, bug fixing, maintenance, dan invoice online gratis.';
 
 export const metadata = {
-  metadataBase: new URL('https://ma23digital.vercel.app'),
+  metadataBase: new URL(siteUrl),
 
   title: {
-    default: 'MA23DIGITAL | Jasa Pembuatan Website & Custom System',
+    default: defaultTitle,
     template: '%s | MA23DIGITAL',
   },
 
-  description:
-    'MA23DIGITAL menyediakan jasa pembuatan website, custom system, web application, bug fixing, maintenance, integrasi API, serta invoice online gratis.',
+  description: defaultDescription,
 
   keywords: [
     'jasa pembuatan website',
+    'jasa pengembangan website',
     'jasa pembuatan web',
     'jasa web development',
     'jasa website custom',
-    'custom website',
     'custom system',
+    'dokumentasi aplikasi',
+    'pengolahan data',
     'software development',
     'web application',
     'bug fixing website',
     'maintenance website',
+    'integrasi API',
     'Laravel developer',
     'CodeIgniter developer',
     'Next.js developer',
     'invoice online gratis',
     'pembuat invoice gratis',
     'MA23DIGITAL',
+    'MA23 Digital Bandung',
   ],
 
   authors: [
     {
       name: 'Maulana Septiyadi',
+      url: siteUrl,
     },
   ],
 
@@ -46,10 +55,9 @@ export const metadata = {
   },
 
   openGraph: {
-    title: 'MA23DIGITAL | Jasa Pembuatan Website & Custom System',
-    description:
-      'Jasa pembuatan website, custom system, bug fixing, maintenance, integrasi API, dan invoice online gratis.',
-    url: 'https://ma23digital.vercel.app',
+    title: defaultTitle,
+    description: defaultDescription,
+    url: siteUrl,
     siteName: 'MA23DIGITAL',
     locale: 'id_ID',
     type: 'website',
@@ -58,16 +66,15 @@ export const metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'MA23DIGITAL - Jasa Pembuatan Website & Custom System',
+        alt: 'MA23DIGITAL - Jasa Pengembangan Website, Dokumentasi Aplikasi & Pengolahan Data',
       },
     ],
   },
 
   twitter: {
     card: 'summary_large_image',
-    title: 'MA23DIGITAL | Jasa Pembuatan Website & Custom System',
-    description:
-      'Jasa pembuatan website, custom system, bug fixing, maintenance, dan invoice online gratis.',
+    title: defaultTitle,
+    description: defaultDescription,
     images: ['/og-image.png'],
   },
 
@@ -77,7 +84,40 @@ export const metadata = {
     googleBot: {
       index: true,
       follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
     },
+  },
+
+  icons: {
+    icon: '/logo.png',
+    shortcut: '/logo.png',
+    apple: '/logo.png',
+  },
+};
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'MA23DIGITAL',
+  url: siteUrl,
+  logo: `${siteUrl}/logo.png`,
+  image: `${siteUrl}/og-image.png`,
+  description: defaultDescription,
+  founder: {
+    '@type': 'Person',
+    name: 'Maulana Septiyadi',
+  },
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Bandung',
+    addressRegion: 'Jawa Barat',
+    addressCountry: 'ID',
+  },
+  areaServed: {
+    '@type': 'Country',
+    name: 'Indonesia',
   },
 };
 
@@ -85,12 +125,22 @@ export default function RootLayout({ children }) {
   return (
     <html lang="id" className="scroll-smooth">
       <head>
-        <link rel="icon" href="/logo.png" />
         {/* Google Search Console Verification */}
-        <meta name="google-site-verification" content="RqOyLMyw8iVVVgjchf3ZnN9Wi6-nFppl7jLzUMGQhnk" />
-        {/* Google AdSense Script Placeholder */}
-        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8864480583512848" 
-        crossorigin="anonymous"></script>
+        <meta
+          name="google-site-verification"
+          content="RqOyLMyw8iVVVgjchf3ZnN9Wi6-nFppl7jLzUMGQhnk"
+        />
+        {/* Google AdSense Script */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8864480583512848"
+          crossOrigin="anonymous"
+        />
+        {/* Structured Data (JSON-LD) */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
       </head>
       <body className="bg-slate-50 text-slate-800 antialiased">
         <Navbar />

@@ -6,6 +6,7 @@ export default function robots() {
         allow: '/',
       },
     ],
-    sitemap: 'https://ma23digital.vercel.app/sitemap.xml',
+    sitemap: 'https://ma23digital.my.id/sitemap.xml',
+    host: 'https://ma23digital.my.id',
   };
 }
